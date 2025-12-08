@@ -57,3 +57,21 @@ The dataset is not included in this repository due to GitHub file size limits.
 It can be downloaded from the official TruEstate assignment link:
 
 https://drive.google.com/file/d/1tzbyuxBmrBwMSXbL22r33FUMtO0V_lxb/view
+
+### Live Demo Note
+
+The full dataset (223 MB) is not included in the deployed backend due to GitHub and free hosting file size limitations.  
+Because of this, the live application may display "Failed to load sales data" on the deployed URL:
+
+- Live frontend (Vercel): https://truestate-retail-sales-app.vercel.app/
+
+To view the complete functionality with real data (search, filters, sorting, pagination), please run the project locally by:
+
+1. Downloading the dataset from the official TruEstate assignment link.
+2. Placing the file inside:
+
+   backend/src/data/
+
+3. Starting the backend and frontend as described above.
+
+
